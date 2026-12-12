@@ -1,0 +1,152 @@
+/*
+ * AMANITA — site configuration
+ * Replace empty strings below with real project data before publishing.
+ */
+const SITE_CONFIG = {
+  serverAddress: '', // Example: play.example.net
+  discordUrl: '',    // Example: https://discord.gg/your-invite
+};
+
+(() => {
+  'use strict';
+
+  const tabs = Array.from(document.querySelectorAll('[role="tab"][data-page]'));
+  const pages = Array.from(document.querySelectorAll('[role="tabpanel"][data-section]'));
+  const nav = document.querySelector('.primary-nav');
+  const menuToggle = document.querySelector('.menu-toggle');
+  const toast = document.getElementById('toast');
+  const backToTop = document.getElementById('back-to-top');
+  let toastTimer;
+
+  const showToast = (message) => {
+    if (!toast) return;
+    toast.textContent = message;
+    toast.classList.add('is-visible');
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(() => toast.classList.remove('is-visible'), 2800);
+  };
+
+  const closeMenu = () => {
+    nav?.classList.remove('is-open');
+    menuToggle?.setAttribute('aria-expanded', 'false');
+    menuToggle?.setAttribute('aria-label', 'Открыть меню');
+  };
+
+  const activatePage = (pageName, options = {}) => {
+    const target = pages.find((page) => page.dataset.section === pageName) || pages[0];
+    if (!target) return;
+
+    pages.forEach((page) => {
+      const isActive = page === target;
+      page.hidden = !isActive;
+      page.classList.toggle('is-active', isActive);
+    });
+
+    tabs.forEach((tab) => {
+      const isActive = tab.dataset.page === target.dataset.section;
+      tab.classList.toggle('is-active', isActive);
+      tab.setAttribute('aria-selected', String(isActive));
+      tab.tabIndex = isActive ? 0 : -1;
+    });
+
+    if (options.updateHash !== false) {
+      const nextHash = `#${target.dataset.section}`;
+      if (window.location.hash !== nextHash) {
+        if (options.replace) window.history.replaceState(null, '', nextHash);
+        else window.history.pushState({ page: target.dataset.section }, '', nextHash);
+      }
+    }
+
+    closeMenu();
+    if (options.scroll !== false) window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  };
+
+  const navigate = (pageName) => activatePage(pageName);
+
+  document.addEventListener('click', (event) => {
+    const navTrigger = event.target.closest('[data-nav]');
+    if (navTrigger) {
+      event.preventDefault();
+      navigate(navTrigger.dataset.nav);
+    }
+  });
+
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => navigate(tab.dataset.page));
+    tab.addEventListener('keydown', (event) => {
+      let nextIndex = null;
+      if (event.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length;
+      if (event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;
+      if (event.key === 'Home') nextIndex = 0;
+      if (event.key === 'End') nextIndex = tabs.length - 1;
+      if (nextIndex !== null) {
+        event.preventDefault();
+        tabs[nextIndex].focus();
+        navigate(tabs[nextIndex].dataset.page);
+      }
+    });
+  });
+
+  menuToggle?.addEventListener('click', () => {
+    const isOpen = nav?.classList.toggle('is-open') ?? false;
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+    menuToggle.setAttribute('aria-label', isOpen ? 'Закрыть меню' : 'Открыть меню');
+  });
+
+  window.addEventListener('popstate', () => {
+    const pageName = window.location.hash.replace('#', '') || 'home';
+    activatePage(pageName, { updateHash: false, scroll: false });
+  });
+
+  // Open the correct tab when a user visits a direct URL such as /#rules.
+  const initialPage = window.location.hash.replace('#', '') || 'home';
+  activatePage(initialPage, { replace: true, scroll: false });
+
+  // Server address and Discord invitation are deliberately empty until supplied by the owner.
+  const serverAddress = SITE_CONFIG.serverAddress.trim();
+  const serverText = serverAddress || '[УКАЖИТЕ IP-АДРЕС]';
+  const serverDisplay = document.getElementById('server-address');
+  const communityServerDisplay = document.getElementById('community-server-address');
+  const copyButtons = [document.getElementById('copy-server'), document.getElementById('copy-server-secondary')].filter(Boolean);
+
+  if (serverDisplay) serverDisplay.textContent = serverAddress || '[УКАЖИТЕ IP-АДРЕС]';
+  if (communityServerDisplay) communityServerDisplay.textContent = serverAddress || '[УКАЖИТЕ IP-АДРЕС]';
+  copyButtons.forEach((button) => {
+    button.disabled = !serverAddress;
+    button.title = serverAddress ? 'Скопировать адрес сервера' : 'Сначала укажите адрес сервера в js/script.js';
+    button.addEventListener('click', async () => {
+      if (!serverAddress) return;
+      try {
+        await navigator.clipboard.writeText(serverAddress);
+        showToast('Адрес сервера скопирован.');
+      } catch (error) {
+        showToast('Не удалось скопировать автоматически. Адрес: ' + serverText);
+      }
+    });
+  });
+
+  const discordLink = document.querySelector('[data-placeholder="discord"]');
+  if (discordLink && SITE_CONFIG.discordUrl.trim()) {
+    discordLink.href = SITE_CONFIG.discordUrl.trim();
+    discordLink.target = '_blank';
+    discordLink.rel = 'noopener noreferrer';
+    discordLink.removeAttribute('aria-disabled');
+    discordLink.classList.remove('is-placeholder-link');
+    discordLink.innerHTML = 'Перейти в Discord <span aria-hidden="true">↗</span>';
+    discordLink.nextElementSibling?.remove();
+  } else if (discordLink) {
+    discordLink.addEventListener('click', (event) => {
+      event.preventDefault();
+      showToast('Ссылка Discord ещё не добавлена. Укажите её в js/script.js.');
+    });
+  }
+
+  document.getElementById('current-year').textContent = String(new Date().getFullYear());
+
+  const updateBackToTop = () => {
+    backToTop?.classList.toggle('is-visible', window.scrollY > 500);
+  };
+  window.addEventListener('scroll', updateBackToTop, { passive: true });
+  updateBackToTop();
+  backToTop?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }));
+})();

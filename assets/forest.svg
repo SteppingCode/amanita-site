@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 900" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="900" y1="0" x2="900" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#26352A"/><stop offset=".48" stop-color="#17251D"/><stop offset="1" stop-color="#0D150F"/></linearGradient>
+    <linearGradient id="beam" x1="900" y1="0" x2="900" y2="780" gradientUnits="userSpaceOnUse"><stop stop-color="#E5D69A" stop-opacity=".58"/><stop offset="1" stop-color="#D5C78A" stop-opacity="0"/></linearGradient>
+    <linearGradient id="ground" x1="900" y1="420" x2="900" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#263629"/><stop offset="1" stop-color="#0A100C"/></linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FF5951"/><stop offset=".55" stop-color="#E91F28"/><stop offset="1" stop-color="#8F111A"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="42"/></filter>
+  </defs>
+  <rect width="1800" height="900" fill="url(#sky)"/>
+  <ellipse cx="1020" cy="160" rx="350" ry="150" fill="#C9BA7D" opacity=".23" filter="url(#blur)"/>
+  <path d="M900 0 1035 0 1250 700 1090 700Z" fill="url(#beam)" opacity=".6"/>
+  <path d="M1080 0h95l-80 650h-105z" fill="url(#beam)" opacity=".2"/>
+  <path d="M0 0h240l-70 900H0z" fill="#0A120D" opacity=".82"/>
+  <path d="M165 0h185L210 900H75z" fill="#132319" opacity=".8"/>
+  <path d="M420 0h140L360 900H230z" fill="#101D14" opacity=".72"/>
+  <path d="M1420 0h180l200 900h-250z" fill="#0A130D" opacity=".82"/>
+  <path d="M1595 0h205v900h-90z" fill="#17241A"/>
+  <path d="M1270 0h130l100 900h-170z" fill="#101C14" opacity=".6"/>
+  <g opacity=".7" fill="#22382A">
+    <path d="m0 190 135-140 135 140-48 8H45z"/><path d="m60 300 145-170 145 170-54 10H110z"/>
+    <path d="m270 235 110-150 110 150-35 8H305z"/><path d="m1370 195 125-170 125 170-48 8h-154z"/>
+    <path d="m1490 320 135-185 135 185-55 10h-160z"/>
+  </g>
+  <path d="M0 555c230-115 390-80 590-25 230 64 405 3 610-55 230-65 405-65 600 35v390H0z" fill="url(#ground)"/>
+  <g opacity=".65" fill="#17261B">
+    <path d="m0 420 88-190 88 190-26 10H26z"/><path d="m145 515 112-235 112 235-38 10H183z"/>
+    <path d="m355 490 88-190 88 190-28 10H383z"/><path d="m1290 495 106-230 106 230-35 10h-142z"/>
+    <path d="m1500 470 100-230 100 230-32 10h-136z"/>
+  </g>
+  <g opacity=".55" fill="#344A35">
+    <circle cx="290" cy="650" r="6"/><circle cx="355" cy="700" r="5"/><circle cx="1280" cy="690" r="7"/><circle cx="1470" cy="630" r="5"/><circle cx="1130" cy="745" r="4"/>
+  </g>
+  <!-- distant blocky amanita clusters -->
+  <g transform="translate(1160 455) scale(.72)">
+    <path d="M58 74h19v86H58z" fill="#D9CF9D"/><path d="M45 59h45v27H45z" fill="url(#cap)"/><path d="M26 45h84v28H26z" fill="#D91F29"/><path d="M48 30h42v22H48z" fill="#F13236"/><path d="M39 41h9v9h-9zM92 47h8v8h-8z" fill="#EDE5C8"/>
+  </g>
+  <g transform="translate(1430 590) scale(.48)">
+    <path d="M58 74h19v86H58z" fill="#D9CF9D"/><path d="M45 59h45v27H45z" fill="#B51A24"/><path d="M26 45h84v28H26z" fill="#E51C28"/><path d="M48 30h42v22H48z" fill="#FF4546"/>
+  </g>
+  <g opacity=".35" fill="#E9D99A"><circle cx="1268" cy="526" r="3"/><circle cx="1320" cy="560" r="2"/><circle cx="1040" cy="660" r="2"/><circle cx="1530" cy="720" r="3"/></g>
+  <rect width="1800" height="900" fill="#07100B" opacity=".24"/>
+</svg>

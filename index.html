@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111610">
+  <meta name="description" content="AMANITA — проект и сообщество в мире Minecraft. Информация, правила, гайды и новости проекта.">
+  <title>AMANITA — мир под кронами</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <header class="site-header">
+    <div class="header-inner shell">
+      <a class="brand" href="#home" data-nav="home" aria-label="AMANITA — главная">
+        <img src="assets/logo.png" alt="Логотип AMANITA" class="brand-logo">
+        <span class="brand-copy"><strong>AMANITA<span class="brand-dot">.</span></strong><small>МИР ПОД КРОНАМИ</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" role="tablist" aria-label="Основная навигация">
+        <button class="nav-link is-active" type="button" role="tab" id="tab-home" aria-controls="page-home" aria-selected="true" data-page="home">Главная</button>
+        <button class="nav-link" type="button" role="tab" id="tab-about" aria-controls="page-about" aria-selected="false" data-page="about" tabindex="-1">О проекте</button>
+        <button class="nav-link" type="button" role="tab" id="tab-rules" aria-controls="page-rules" aria-selected="false" data-page="rules" tabindex="-1">Правила</button>
+        <button class="nav-link" type="button" role="tab" id="tab-guides" aria-controls="page-guides" aria-selected="false" data-page="guides" tabindex="-1">Wiki / Гайды</button>
+        <button class="nav-link" type="button" role="tab" id="tab-news" aria-controls="page-news" aria-selected="false" data-page="news" tabindex="-1">Новости</button>
+        <button class="nav-link" type="button" role="tab" id="tab-faq" aria-controls="page-faq" aria-selected="false" data-page="faq" tabindex="-1">FAQ</button>
+        <button class="nav-link" type="button" role="tab" id="tab-community" aria-controls="page-community" aria-selected="false" data-page="community" tabindex="-1">Сообщество</button>
+      </nav>
+      <a class="header-join" href="#community" data-nav="community">Вступить в сообщество <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main" class="shell main-shell">
+    <!-- HOME -->
+    <section class="page is-active" id="page-home" role="tabpanel" aria-labelledby="tab-home" tabindex="0" data-section="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-art" aria-hidden="true"></div>
+        <div class="hero-content">
+          <div class="eyebrow"><span class="eyebrow-square"></span> MINECRAFT · ИГРОВОЙ МИР И СООБЩЕСТВО</div>
+          <h1 id="hero-title">AMANITA<span class="red-dot">.</span></h1>
+          <p class="hero-lead">Мир, где истории растут под кронами.</p>
+          <p class="hero-description">Исследуй загадочные тропы, создавай собственные истории и находи тех, с кем хочется разделить приключение.</p>
+          <div class="hero-actions">
+            <button class="button button-red" type="button" data-nav="community">Присоединиться <span aria-hidden="true">↗</span></button>
+            <button class="button button-outline" type="button" data-nav="about">Познакомиться с проектом</button>
+          </div>
+        </div>
+        <div class="hero-coordinate"><span class="tiny-mushroom" aria-hidden="true">✦</span><span>01 / ЛЕС АМАНИТЫ</span></div>
+      </section>
+
+      <section class="server-panel" aria-label="Информация о сервере">
+        <div class="server-address">
+          <span class="server-icon" aria-hidden="true">⌘</span>
+          <div><span class="meta-label">АДРЕС СЕРВЕРА</span><strong id="server-address">[УКАЖИТЕ IP-АДРЕС]</strong><small>Адрес появится после настройки проекта</small></div>
+        </div>
+        <div class="server-meta"><span class="meta-label">СТАТУС</span><strong class="status-muted"><i></i> Не настроен</strong></div>
+        <div class="server-meta"><span class="meta-label">ВЕРСИЯ</span><strong>Уточняется</strong></div>
+        <button class="button button-small button-outline" type="button" id="copy-server" disabled title="Сначала укажите адрес сервера">Скопировать IP</button>
+        <button class="button button-small button-ghost" type="button" data-nav="guides">Как начать?</button>
+      </section>
+
+      <section class="section-block intro-grid">
+        <div class="intro-copy">
+          <p class="section-kicker"><span></span> 01 / МИР AMANITA</p>
+          <h2>За границей привычного леса</h2>
+          <p>AMANITA — проект Minecraft, вдохновлённый атмосферой таинственного леса, спокойствием исследования и силой сообщества. Здесь важны не только места на карте, но и истории, которые появляются вместе с игроками.</p>
+          <button class="text-link" type="button" data-nav="about">Больше о проекте <span>↗</span></button>
+        </div>
+        <div class="mushroom-showcase" aria-label="Логотип проекта AMANITA">
+          <div class="showcase-glow"></div><img src="assets/logo.png" alt="Пиксельный красный мухомор">
+          <span class="showcase-caption">СИМВОЛ НАШЕГО ЛЕСА</span>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="section-heading-row"><div><p class="section-kicker"><span></span> 02 / ЧТО ВНУТРИ</p><h2>Создай свою историю</h2><p class="section-subtitle">Направления, которые могут стать частью проекта. Состав возможностей уточняется.</p></div></div>
+        <div class="feature-grid feature-grid-home">
+          <article class="feature-card"><span class="feature-icon">◇</span><h3>Выживание и строительство</h3><p>Находи ресурсы, выбирай место и превращай его в собственный уголок леса.</p><span class="card-index">01</span></article>
+          <article class="feature-card"><span class="feature-icon">✧</span><h3>Исследование мира</h3><p>Открывай новые маршруты, необычные места и точки интереса.</p><span class="card-index">02</span></article>
+          <article class="feature-card"><span class="feature-icon">⌘</span><h3>Экономика и обмен</h3><p>Пространство для торговли, совместных проектов и обмена находками.</p><span class="card-index">03</span></article>
+        </div>
+        <p class="content-note">Иллюстративные направления — подтвердите и дополните их перед публикацией.</p>
+      </section>
+
+      <section class="section-block world-block">
+        <div class="section-heading-row"><div><p class="section-kicker"><span></span> 03 / ПОЛЕВЫЕ ЗАМЕТКИ</p><h2>Исследуй окрестности</h2></div><span class="section-aside">АТЛАС МИРА · КОНЦЕПТ</span></div>
+        <div class="world-grid">
+          <article class="world-card world-card-one"><div class="world-art"><span class="pixel-cap"></span></div><div class="world-card-copy"><h3>Споровый бор</h3><p>Тихий хвойный лес, где теряются тропы и начинаются истории.</p><span>МЕСТО ДЛЯ ОПИСАНИЯ ЛОКАЦИИ</span></div></article>
+          <article class="world-card world-card-two"><div class="world-art"><span class="pixel-cap"></span></div><div class="world-card-copy"><h3>Латерн-Холлоу</h3><p>Тёплый свет среди деревьев и уютные места для встреч.</p><span>МЕСТО ДЛЯ ОПИСАНИЯ ЛОКАЦИИ</span></div></article>
+          <article class="world-card world-card-three"><div class="world-art"><span class="pixel-cap"></span></div><div class="world-card-copy"><h3>Под пологом</h3><p>Там, где лучи солнца едва касаются лесной земли.</p><span>МЕСТО ДЛЯ ОПИСАНИЯ ЛОКАЦИИ</span></div></article>
+        </div>
+        <p class="content-note">Названия и описания локаций — демонстрационный макет, замените реальными данными проекта.</p>
+      </section>
+
+      <section class="community-band">
+        <div><p class="section-kicker"><span></span> СООБЩЕСТВО / AMANITA</p><h2>Лес становится домом, когда есть с кем его разделить.</h2><p>Новости проекта, вопросы, предложения и общение — соберите всё в одном месте.</p></div>
+        <div class="community-band-side"><span class="meta-label">НАШЕ СООБЩЕСТВО</span><strong>Увидимся под кронами.</strong><button class="text-link" type="button" data-nav="community">Контакты и ссылки <span>↗</span></button></div>
+      </section>
+
+      <section class="section-block news-preview-block">
+        <div class="section-heading-row"><div><p class="section-kicker"><span></span> 04 / ДОСКА ОБЪЯВЛЕНИЙ</p><h2>Новости проекта</h2></div><button class="text-link heading-link" type="button" data-nav="news">Все новости <span>↗</span></button></div>
+        <div class="news-grid">
+          <article class="news-card"><div class="news-art news-art-forest"></div><div class="news-card-body"><span class="news-meta">ОБЪЯВЛЕНИЯ · ДАТА НЕ УКАЗАНА</span><h3>Здесь появятся новости</h3><p>Добавьте анонсы обновлений, события и важные сообщения команды.</p><button class="text-link" type="button" data-nav="news">Открыть раздел <span>↗</span></button></div></article>
+          <article class="news-card"><div class="news-art news-art-mushroom"></div><div class="news-card-body"><span class="news-meta">СООБЩЕСТВО · ДАТА НЕ УКАЗАНА</span><h3>Истории из нашего леса</h3><p>Публикуйте новости игроков, итоги мероприятий и заметки о развитии проекта.</p><button class="text-link" type="button" data-nav="news">Открыть раздел <span>↗</span></button></div></article>
+        </div>
+      </section>
+      <section class="closing-cta"><p class="section-kicker"><span></span> ТВОЯ ИСТОРИЯ НАЧИНАЕТСЯ ЗДЕСЬ</p><h2>До встречи в лесу.</h2><button class="button button-red" type="button" data-nav="community">Найти сообщество <span>↗</span></button></section>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="page" id="page-about" role="tabpanel" aria-labelledby="tab-about" tabindex="0" data-section="about" hidden>
+      <div class="page-hero page-hero-compact"><p class="section-kicker"><span></span> ИСТОРИЯ И ИДЕЯ</p><h1>О проекте<span class="red-dot">.</span></h1><p>Немного тишины, немного магии и целый мир для историй, которые создаются вместе.</p></div>
+      <div class="about-layout">
+        <div class="about-main"><p class="section-kicker"><span></span> КОНЦЕПЦИЯ</p><h2>Мир под кронами</h2><p class="large-copy">AMANITA — название и образ проекта, вдохновлённый лесом и пиксельным мухомором. Это пространство для игрового исследования, творчества и общения.</p><p>Здесь будет опубликовано полное описание мира: его история, особенности, цели развития и принципы сообщества. Пока проектная информация не предоставлена, этот текст служит редакционным шаблоном.</p><div class="placeholder-panel"><span class="meta-label">ДОПОЛНИТЕ ИНФОРМАЦИЮ</span><strong>[Добавьте историю создания и главную идею проекта]</strong><small>Замените этот блок на утверждённое описание.</small></div></div>
+        <aside class="about-aside"><img src="assets/logo.png" alt="Логотип AMANITA"><span class="meta-label">ОБРАЗ ПРОЕКТА</span><h3>Мухомор как знак узнаваемого мира</h3><p>Красная шляпка, светлая ножка и глубокие лесные оттенки задают визуальный характер сайта.</p></aside>
+      </div>
+      <div class="section-block"><p class="section-kicker"><span></span> ОРИЕНТИРЫ</p><h2>На чём строится идея</h2><div class="principle-grid"><article class="principle-card"><span>01</span><h3>Исследование</h3><p>Открывать новое и находить собственные маршруты.</p></article><article class="principle-card"><span>02</span><h3>Творчество</h3><p>Создавать места, проекты и общие воспоминания.</p></article><article class="principle-card"><span>03</span><h3>Сообщество</h3><p>Делать игровой мир дружелюбным пространством для общения.</p></article></div></div>
+      <div class="placeholder-panel wide-placeholder"><span class="meta-label">КОМАНДА ПРОЕКТА</span><strong>[Добавьте информацию об администрации, разработчиках и способах связи]</strong><small>Имена, роли и контакты следует заполнить перед публикацией.</small></div>
+    </section>
+
+    <!-- RULES -->
+    <section class="page" id="page-rules" role="tabpanel" aria-labelledby="tab-rules" tabindex="0" data-section="rules" hidden>
+      <div class="page-hero page-hero-compact"><p class="section-kicker"><span></span> ДОГОВОРЁННОСТИ СООБЩЕСТВА</p><h1>Правила леса<span class="red-dot">.</span></h1><p>Здесь будет опубликована официальная редакция правил проекта. До утверждения этот раздел является шаблоном.</p></div>
+      <div class="rules-alert"><span class="alert-icon">!</span><div><strong>Важно: правила ещё не предоставлены владельцем проекта.</strong><p>Не считайте карточки ниже официальными правилами. Заполните их точными формулировками, санкциями и порядком обжалования.</p></div></div>
+      <div class="rules-layout">
+        <aside class="rules-index"><span class="meta-label">СОДЕРЖАНИЕ</span><a href="#rule-general">01 · Общие положения</a><a href="#rule-chat">02 · Общение</a><a href="#rule-game">03 · Игровой процесс</a><a href="#rule-build">04 · Строительство</a><a href="#rule-players">05 · Взаимодействие</a><a href="#rule-ban">06 · Запреты</a><a href="#rule-punishments">07 · Наказания</a><a href="#rule-appeal">08 · Обжалование</a></aside>
+        <div class="rules-list">
+          <article class="rule-group" id="rule-general"><span class="rule-number">01</span><div><h2>Общие положения</h2><p>Опишите область действия правил, возрастные или иные требования, а также порядок ознакомления с актуальной редакцией.</p><div class="rule-placeholder">[Добавьте утверждённые общие правила]</div></div></article>
+          <article class="rule-group" id="rule-chat"><span class="rule-number">02</span><div><h2>Правила общения</h2><p>Укажите нормы общения в игровом чате, голосовых каналах и официальных сообществах.</p><div class="rule-placeholder">[Добавьте правила общения и модерации]</div></div></article>
+          <article class="rule-group" id="rule-game"><span class="rule-number">03</span><div><h2>Игровой процесс</h2><p>Уточните ограничения и договорённости, связанные с игровыми механиками и честной игрой.</p><div class="rule-placeholder">[Добавьте правила игрового процесса]</div></div></article>
+          <article class="rule-group" id="rule-build"><span class="rule-number">04</span><div><h2>Строительство</h2><p>Опишите правила размещения построек, защиты территорий и взаимодействия с чужими постройками.</p><div class="rule-placeholder">[Добавьте правила строительства]</div></div></article>
+          <article class="rule-group" id="rule-players"><span class="rule-number">05</span><div><h2>Взаимодействие с игроками</h2><p>Зафиксируйте правила торговли, совместной игры, использования ресурсов и разрешения споров.</p><div class="rule-placeholder">[Добавьте правила взаимодействия]</div></div></article>
+          <article class="rule-group" id="rule-ban"><span class="rule-number">06</span><div><h2>Запрещённые действия</h2><p>Перечислите конкретные запрещённые действия и укажите применимые исключения, если они есть.</p><div class="rule-placeholder">[Добавьте утверждённый список запретов]</div></div></article>
+          <article class="rule-group" id="rule-punishments"><span class="rule-number">07</span><div><h2>Меры и наказания</h2><p>Укажите виды санкций, основания для их применения и порядок информирования игрока.</p><div class="rule-placeholder">[Добавьте таблицу санкций — не публикуйте неподтверждённые сроки]</div></div></article>
+          <article class="rule-group" id="rule-appeal"><span class="rule-number">08</span><div><h2>Обжалование решений</h2><p>Опишите, куда обращаться, какие сведения приложить и в какие сроки рассматриваются обращения.</p><div class="rule-placeholder">[Добавьте ссылку или инструкцию для подачи апелляции]</div></div></article>
+        </div>
+      </div>
+    </section>
+    
+    <!-- GUIDES -->
+    <section class="page" id="page-guides" role="tabpanel" aria-labelledby="tab-guides" tabindex="0" data-section="guides" hidden>
+      <div class="page-hero page-hero-compact"><p class="section-kicker"><span></span> БАЗА ЗНАНИЙ</p><h1>Wiki / Гайды<span class="red-dot">.</span></h1><p>Памятки, инструкции и ответы, которые помогут освоиться в проекте.</p></div>
+      <div class="guide-intro"><div><span class="meta-label">НАЧНИТЕ ЗДЕСЬ</span><h2>Путеводитель по AMANITA</h2><p>Заполните материалы под реальные правила, команды и механики сервера. Ниже — структура будущей базы знаний.</p></div><div class="guide-mark">A<span>.</span></div></div>
+      <div class="guide-list">
+        <details class="guide-item" open><summary><span class="guide-count">01</span><span><strong>Первый вход на сервер</strong><small>Подключение и начало игры</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Добавьте пошаговую инструкцию: требования к версии игры, адрес сервера, порядок подключения и контакт для технической помощи.</p><div class="rule-placeholder">[Укажите версию Minecraft, адрес сервера и инструкцию подключения]</div></div></details>
+        <details class="guide-item"><summary><span class="guide-count">02</span><span><strong>Основные механики</strong><small>Что важно знать в начале</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Опишите подтверждённые игровые системы, особенности мира и действия, которые должен знать новичок.</p><div class="rule-placeholder">[Добавьте описание механик проекта]</div></div></details>
+        <details class="guide-item"><summary><span class="guide-count">03</span><span><strong>Команды и полезные настройки</strong><small>Справочник команд</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Добавьте только существующие команды с точным синтаксисом, назначением и доступностью для игроков.</p><div class="rule-placeholder">[Добавьте список проверенных команд]</div></div></details>
+        <details class="guide-item"><summary><span class="guide-count">04</span><span><strong>Торговля и экономика</strong><small>Обмен и внутриигровые ценности</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Если на проекте есть экономика, расскажите о валюте, торговых интерфейсах и безопасном обмене.</p><div class="rule-placeholder">[Опишите фактическую экономическую систему или удалите раздел]</div></div></details>
+        <details class="guide-item"><summary><span class="guide-count">05</span><span><strong>Частые технические вопросы</strong><small>Решение проблем с подключением</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Соберите проверенные решения для типичных ошибок подключения и укажите канал, куда отправлять отчёты.</p><div class="rule-placeholder">[Добавьте проверенные способы решения проблем]</div></div></details>
+      </div>
+    </section>
+
+    <!-- NEWS -->
+    <section class="page" id="page-news" role="tabpanel" aria-labelledby="tab-news" tabindex="0" data-section="news" hidden>
+      <div class="page-hero page-hero-compact"><p class="section-kicker"><span></span> ДОСКА ОБЪЯВЛЕНИЙ</p><h1>Новости<span class="red-dot">.</span></h1><p>Обновления, события и важные сообщения команды проекта.</p></div>
+      <div class="news-filter-row"><span class="meta-label">ЛЕНТА ПРОЕКТА</span><span class="news-count">ПУБЛИКАЦИИ ПОЯВЯТСЯ ЗДЕСЬ</span></div>
+      <div class="news-grid news-grid-full">
+        <article class="news-card"><div class="news-art news-art-forest"></div><div class="news-card-body"><span class="news-meta">ШАБЛОН ПУБЛИКАЦИИ · ДАТА</span><h2>Заголовок новости</h2><p>Краткое описание обновления, объявления или события. Замените этот текст реальной публикацией перед запуском сайта.</p><span class="draft-label">ЧЕРНОВИК · НЕ ПУБЛИКОВАТЬ</span></div></article>
+        <article class="news-card"><div class="news-art news-art-mushroom"></div><div class="news-card-body"><span class="news-meta">ШАБЛОН ПУБЛИКАЦИИ · ДАТА</span><h2>События сообщества</h2><p>Здесь можно рассказывать о встречах игроков, конкурсах и результатах совместных проектов.</p><span class="draft-label">ЧЕРНОВИК · НЕ ПУБЛИКОВАТЬ</span></div></article>
+        <article class="news-card"><div class="news-art news-art-lantern"></div><div class="news-card-body"><span class="news-meta">ШАБЛОН ПУБЛИКАЦИИ · ДАТА</span><h2>Заметки разработчиков</h2><p>Добавляйте сведения о работе над проектом, изменениях и планах, которые уже можно раскрыть.</p><span class="draft-label">ЧЕРНОВИК · НЕ ПУБЛИКОВАТЬ</span></div></article>
+      </div>
+      <div class="placeholder-panel wide-placeholder"><span class="meta-label">ДОБАВИТЬ НОВОСТЬ</span><strong>Внесите публикации в блок разметки раздела «Новости» в файле index.html.</strong><small>Для каждой новости укажите проверенную дату, категорию, заголовок и содержание.</small></div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="page" id="page-faq" role="tabpanel" aria-labelledby="tab-faq" tabindex="0" data-section="faq" hidden>
+      <div class="page-hero page-hero-compact"><p class="section-kicker"><span></span> ВОПРОСЫ И ОТВЕТЫ</p><h1>FAQ<span class="red-dot">.</span></h1><p>Короткие ответы на вопросы, которые могут возникнуть перед знакомством с проектом.</p></div>
+      <div class="faq-intro"><div><span class="meta-label">ПОДСКАЗКА ПУТЕШЕСТВЕННИКУ</span><h2>Не нашли ответ?</h2><p>Добавьте официальный способ связи с администрацией на странице сообщества. Ответы ниже нужно сверить с фактическими настройками проекта.</p></div><button class="button button-outline" type="button" data-nav="community">Контакты <span>↗</span></button></div>
+      <div class="faq-list">
+        <details class="guide-item" open><summary><span class="guide-count">01</span><span><strong>Как присоединиться к проекту?</strong><small>Подключение к серверу</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Для подключения понадобится актуальный адрес сервера и поддерживаемая версия игры. Эти данные пока не предоставлены.</p><div class="rule-placeholder">[Укажите IP-адрес сервера, версию Minecraft и инструкцию подключения]</div></div></details>
+        <details class="guide-item"><summary><span class="guide-count">02</span><span><strong>Какая версия Minecraft нужна?</strong><small>Совместимость клиента</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Точная версия не указана. Добавьте номер версии и информацию о необходимости модификаций или лаунчера, если они используются.</p><div class="rule-placeholder">[Укажите подтверждённую версию и требования]</div></div></details>
+        <details class="guide-item"><summary><span class="guide-count">03</span><span><strong>Где прочитать правила проекта?</strong><small>Правила и ограничения</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Откройте вкладку «Правила». Перед запуском сайта замените шаблон официальной редакцией, утверждённой командой проекта.</p><button class="text-link" type="button" data-nav="rules">Перейти к правилам <span>↗</span></button></div></details>
+        <details class="guide-item"><summary><span class="guide-count">04</span><span><strong>Что делать, если не получается подключиться?</strong><small>Техническая помощь</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Добавьте сюда проверенные шаги диагностики: проверку версии, адреса и сетевого подключения, а также контакт поддержки.</p><div class="rule-placeholder">[Добавьте инструкцию и канал обращения в поддержку]</div></div></details>
+        <details class="guide-item"><summary><span class="guide-count">05</span><span><strong>Как связаться с администрацией?</strong><small>Обращения и обратная связь</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Официальные контакты пока не добавлены. Укажите рабочую ссылку на сообщество или другой канал связи.</p><button class="text-link" type="button" data-nav="community">Открыть контакты <span>↗</span></button></div></details>
+        <details class="guide-item"><summary><span class="guide-count">06</span><span><strong>Как сообщить об ошибке или нарушении?</strong><small>Обратная связь</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Опишите процедуру обращения, какие сведения и доказательства нужно приложить и кто рассматривает такие сообщения.</p><div class="rule-placeholder">[Добавьте утверждённую процедуру обращения]</div></div></details>
+      </div>
+    </section>
+
+    <!-- COMMUNITY -->
+    <section class="page" id="page-community" role="tabpanel" aria-labelledby="tab-community" tabindex="0" data-section="community" hidden>
+      <div class="page-hero page-hero-compact"><p class="section-kicker"><span></span> ЛЮДИ И СВЯЗЬ</p><h1>Сообщество<span class="red-dot">.</span></h1><p>Присоединяйся к разговору, задавай вопросы и следи за жизнью проекта.</p></div>
+      <div class="community-layout">
+        <div class="community-main"><div class="community-emblem"><img src="assets/logo.png" alt="Логотип AMANITA"></div><span class="meta-label">AMANITA COMMUNITY</span><h2>Найдётся место и для твоей истории.</h2><p>Добавьте сюда официальные площадки проекта, чтобы участники могли быстро найти друг друга и связаться с командой.</p><a class="button button-red is-placeholder-link" href="#community" aria-disabled="true" data-placeholder="discord">Discord скоро появится <span>↗</span></a></div>
+        <div class="contact-stack"><article class="contact-card"><span class="contact-icon">⌘</span><div><span class="meta-label">ИГРОВОЙ СЕРВЕР</span><h3>Адрес для подключения</h3><p id="community-server-address">[УКАЖИТЕ IP-АДРЕС]</p><button class="text-link" id="copy-server-secondary" type="button" disabled>Скопировать адрес <span>↗</span></button></div></article><article class="contact-card"><span class="contact-icon">✉</span><div><span class="meta-label">ПОДДЕРЖКА</span><h3>Связь с администрацией</h3><p>[УКАЖИТЕ КОНТАКТ ИЛИ ССЫЛКУ]</p><span class="field-hint">Заполните контакт для вопросов и обращений.</span></div></article><article class="contact-card"><span class="contact-icon">▤</span><div><span class="meta-label">ИНФОРМАЦИЯ</span><h3>Правила и инструкции</h3><p>Основные материалы собраны в разделах сайта.</p><button class="text-link" type="button" data-nav="rules">Перейти к правилам <span>↗</span></button></div></article></div>
+      </div>
+      </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-main">
+      <div class="footer-brand"><a class="brand" href="#home" data-nav="home"><img src="assets/logo.png" alt="" class="brand-logo"><span class="brand-copy"><strong>AMANITA<span class="brand-dot">.</span></strong><small>МИР ПОД КРОНАМИ</small></span></a><p>Независимый игровой проект и сообщество Minecraft. Информация на сайте дополняется командой проекта.</p></div>
+      <div class="footer-col"><span class="meta-label">НАВИГАЦИЯ</span><button data-nav="about">О проекте</button><button data-nav="rules">Правила</button></div>
+      <div class="footer-col"><span class="meta-label">МАТЕРИАЛЫ</span><button data-nav="guides">Wiki / Гайды</button><button data-nav="news">Новости</button><button data-nav="faq">FAQ</button><button data-nav="community">Сообщество</button></div>
+      <div class="footer-col footer-contact"><span class="meta-label">НА СВЯЗИ</span><span>Discord — ссылка не добавлена</span><span>Контакты — заполните данные</span><button data-nav="community">Все контакты ↗</button></div>
+    </div>
+    <div class="shell footer-bottom"><span>© <span id="current-year">2026</span> AMANITA</span></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Наверх">↑</button>
+</body>
+</html>
