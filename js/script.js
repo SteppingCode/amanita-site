@@ -4,7 +4,7 @@
  */
 const SITE_CONFIG = {
   serverAddress: '', // Example: play.example.net
-  discordUrl: '',    // Example: https://discord.gg/your-invite
+  discordUrl: 'https://discord.gg/GArnadwmtj',
 };
 
 (() => {
@@ -104,16 +104,17 @@ const SITE_CONFIG = {
 
   // Server address and Discord invitation are deliberately empty until supplied by the owner.
   const serverAddress = SITE_CONFIG.serverAddress.trim();
-  const serverText = serverAddress || '[УКАЖИТЕ IP-АДРЕС]';
+  const serverText = serverAddress || '[ТУТ БУДЕТ IP-АДРЕС]';
   const serverDisplay = document.getElementById('server-address');
   const communityServerDisplay = document.getElementById('community-server-address');
   const copyButtons = [document.getElementById('copy-server'), document.getElementById('copy-server-secondary')].filter(Boolean);
 
-  if (serverDisplay) serverDisplay.textContent = serverAddress || '[УКАЖИТЕ IP-АДРЕС]';
-  if (communityServerDisplay) communityServerDisplay.textContent = serverAddress || '[УКАЖИТЕ IP-АДРЕС]';
+  if (serverDisplay) serverDisplay.textContent = serverAddress || '[ТУТ БУДЕТ IP-АДРЕС]';
+  if (communityServerDisplay) communityServerDisplay.textContent = serverAddress || '[ТУТ БУДЕТ IP-АДРЕС]';
   copyButtons.forEach((button) => {
     button.disabled = !serverAddress;
-    button.title = serverAddress ? 'Скопировать адрес сервера' : 'Сначала укажите адрес сервера в js/script.js';
+    // button.title = serverAddress ? 'Скопировать адрес сервера' : 'Сначала укажите адрес сервера в js/script.js';
+    button.title = 'Скопировать адрес сервера';
     button.addEventListener('click', async () => {
       if (!serverAddress) return;
       try {
