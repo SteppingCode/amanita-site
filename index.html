@@ -25,8 +25,7 @@
         <button class="nav-link is-active" type="button" role="tab" id="tab-home" aria-controls="page-home" aria-selected="true" data-page="home">Главная</button>
         <button class="nav-link" type="button" role="tab" id="tab-about" aria-controls="page-about" aria-selected="false" data-page="about" tabindex="-1">О проекте</button>
         <button class="nav-link" type="button" role="tab" id="tab-rules" aria-controls="page-rules" aria-selected="false" data-page="rules" tabindex="-1">Правила</button>
-        <button class="nav-link" type="button" role="tab" id="tab-guides" aria-controls="page-guides" aria-selected="false" data-page="guides" tabindex="-1">Wiki / Гайды</button>
-        <button class="nav-link" type="button" role="tab" id="tab-faq" aria-controls="page-faq" aria-selected="false" data-page="faq" tabindex="-1">FAQ</button>
+        <button class="nav-link" type="button" role="tab" id="tab-guides" aria-controls="page-guides" aria-selected="false" data-page="guides" tabindex="-1">Wiki</button>
         <button class="nav-link" type="button" role="tab" id="tab-community" aria-controls="page-community" aria-selected="false" data-page="community" tabindex="-1">Сообщество</button>
       </nav>
       <a class="header-join" href="#community" data-nav="community">Вступить в сообщество <span aria-hidden="true">↗</span></a>
@@ -132,28 +131,48 @@
     
     <!-- GUIDES -->
     <section class="page" id="page-guides" role="tabpanel" aria-labelledby="tab-guides" tabindex="0" data-section="guides" hidden>
-      <div class="page-hero page-hero-compact"><p class="section-kicker"><span></span> БАЗА ЗНАНИЙ</p><h1>Wiki / Гайды<span class="red-dot">.</span></h1><p>Памятки, инструкции и ответы, которые помогут освоиться в проекте.</p></div>
+      <div class="page-hero page-hero-compact"><p class="section-kicker"><span></span> БАЗА ЗНАНИЙ</p><h1>Wiki<span class="red-dot">.</span></h1><p>Памятки, инструкции и ответы, которые помогут освоиться в проекте.</p></div>
       <div class="guide-intro"><div><span class="meta-label">НАЧНИТЕ ЗДЕСЬ</span><h2>Путеводитель по AMANITA</h2></div><div class="guide-mark">A<span>.</span></div></div>
       <div class="guide-list">
-        <details class="guide-item"><summary><span class="guide-count">01</span><span><strong>Первый вход на сервер</strong><small>Подключение и начало игры</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Добавьте пошаговую инструкцию: требования к версии игры, адрес сервера, порядок подключения и контакт для технической помощи.</p><div class="rule-placeholder">[Укажите версию Minecraft, адрес сервера и инструкцию подключения]</div></div></details>
-        <details class="guide-item"><summary><span class="guide-count">02</span><span><strong>Основные механики</strong><small>Что важно знать в начале</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Опишите подтверждённые игровые системы, особенности мира и действия, которые должен знать новичок.</p><div class="rule-placeholder">[Добавьте описание механик проекта]</div></div></details>
-        <details class="guide-item"><summary><span class="guide-count">03</span><span><strong>Команды и полезные настройки</strong><small>Справочник команд</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Добавьте только существующие команды с точным синтаксисом, назначением и доступностью для игроков.</p><div class="rule-placeholder">[Добавьте список проверенных команд]</div></div></details>
-        <details class="guide-item"><summary><span class="guide-count">04</span><span><strong>Торговля и экономика</strong><small>Обмен и внутриигровые ценности</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Если на проекте есть экономика, расскажите о валюте, торговых интерфейсах и безопасном обмене.</p><div class="rule-placeholder">[Опишите фактическую экономическую систему или удалите раздел]</div></div></details>
-        <details class="guide-item"><summary><span class="guide-count">05</span><span><strong>Частые технические вопросы</strong><small>Решение проблем с подключением</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Соберите проверенные решения для типичных ошибок подключения и укажите канал, куда отправлять отчёты.</p><div class="rule-placeholder">[Добавьте проверенные способы решения проблем]</div></div></details>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="page" id="page-faq" role="tabpanel" aria-labelledby="tab-faq" tabindex="0" data-section="faq" hidden>
-      <div class="page-hero page-hero-compact"><p class="section-kicker"><span></span> ВОПРОСЫ И ОТВЕТЫ</p><h1>FAQ<span class="red-dot">.</span></h1><p>Короткие ответы на вопросы, которые могут возникнуть перед знакомством с проектом.</p></div>
-      <div class="faq-intro"><div><span class="meta-label">ПОДСКАЗКИ ИГРОКАМ</span><h2>Не нашли ответ?</h2></div><button class="button button-outline" type="button" data-nav="community">Контакты <span>↗</span></button></div>
-      <div class="faq-list">
-        <details class="guide-item"><summary><span class="guide-count">01</span><span><strong>Сколько длиться сезон?</strong><small>Подключение к серверу</small></span><span class="summary-plus"></span></summary><div class="guide-content"><div class="rule-placeholder">Минимально 5 месяцев, но может быть продлён.</div></div></details>
-        <details class="guide-item"><summary><span class="guide-count">01</span><span><strong>Как присоединиться к проекту?</strong><small>Подключение к серверу</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Для подключения понадобится актуальный адрес сервера и поддерживаемая версия игры. Эти данные пока не предоставлены.</p><div class="rule-placeholder">[Укажите IP-адрес сервера, версию Minecraft и инструкцию подключения]</div></div></details>
-        <details class="guide-item"><summary><span class="guide-count">01</span><span><strong>Как присоединиться к проекту?</strong><small>Подключение к серверу</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Для подключения понадобится актуальный адрес сервера и поддерживаемая версия игры. Эти данные пока не предоставлены.</p><div class="rule-placeholder">[Укажите IP-адрес сервера, версию Minecraft и инструкцию подключения]</div></div></details>
-        <details class="guide-item"><summary><span class="guide-count">01</span><span><strong>Как присоединиться к проекту?</strong><small>Подключение к серверу</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Для подключения понадобится актуальный адрес сервера и поддерживаемая версия игры. Эти данные пока не предоставлены.</p><div class="rule-placeholder">[Укажите IP-адрес сервера, версию Minecraft и инструкцию подключения]</div></div></details>
-        <details class="guide-item"><summary><span class="guide-count">01</span><span><strong>Как присоединиться к проекту?</strong><small>Подключение к серверу</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Для подключения понадобится актуальный адрес сервера и поддерживаемая версия игры. Эти данные пока не предоставлены.</p><div class="rule-placeholder">[Укажите IP-адрес сервера, версию Minecraft и инструкцию подключения]</div></div></details>
-        
+        <details class="guide-item"><summary><span class="guide-count">01</span><span><strong>Первый вход на сервер</strong><small>Подключение и начало игры</small></span><span class="summary-plus"></span></summary><div class="guide-content">
+          <p>Здесь находится актуальная информация о сервере.</p>
+          <div class="rule-placeholder"><b>Какой ip сервера?</b><br><br><span style="text-decoration: underline; cursor: pointer;" data-nav="home">Тут будет ip сервера.</span></div>
+          <div class="rule-placeholder"><b>Сколько длиться сезон?</b><br><br>Минимально 5 месяцев, но может быть продлён.</div>
+          <div class="rule-placeholder"><b>Какая версия сервера?</b><br><br>AMANITA season 1 на версии 26.3. Подключиться с других версий не получится.</div>
+          <div class="rule-placeholder"><b>Могу ли я играть с телефона, приставки или Bedrock Edition в целом?</b><br><br>Нет, сервер доступен только на Java Edition. Minecraft: Java Edition доступна на Windows, macOS и Linux.</div>
+          <div class="rule-placeholder"><b>Нужна ли лицензия для игры на Аманите?</b><br><br>Нет, играть можно как и с лицензией игры, так и с пиратской версией.</div>
+          <div class="rule-placeholder"><b>Где можно прочитать правила сервера?</b><br><br>На этом сайте в разделе <span style="text-decoration: underline; cursor: pointer;" data-nav="rules">«Правила»</span> или в Discord</div>
+          <div class="rule-placeholder"><b>Запрещённые моды</b><br><br>Вот список запрещённых модов на сервере, за которые предусмотрен бан:<br><i>Xray, Baritone и его аналоги, Tweakeroo, Better PVP, MultiConnect, SeedCracker и его аналоги, Wurst, Liquidbounce, MeteorClient и любые другие клиенты для майнкрафта (включая лунар), Printer (включая принтер в Litematica), NoFog, Freecam (Fair Play разрешен), Auto Totem, Switch Totems, AutoClicker (в любом виде), AutoFish, AutoMine, JSMacros, ChestStealer, NoMiningCooldown, Chams, InvMove, Mace Attack Assistance, Elytra Swap, Cut through, Гамма и изменение яркости, Мини-Карты с отображением мобов, игроков и пещер, librarian trade finder, любые автокликеры, accurate block placement с функцией быстрого ломания блоков</i><br><br><span style="text-decoration: underline;">Настройка мини карты:</span><br><b>Xaero`s Minimap:</b><br>
+            Главное меню (Y) --> Настройки радара --> Отображение радара на "Выкл." Главное меню (Y) --> Настройки карты блоков --> Режим пещер на "Выкл."<br><br>
+            <b>JourneyMap:</b><br>Карта (J) --> Настройки --> Отключить параметры "Отображение игроков", "Отображение жителей", "Отображение питомцев", "Отображение животных" и "Показывать подземелья" во всех режимах карты</div>
+        </div></details>
+        <!-- <details class="guide-item"><summary><span class="guide-count">02</span><span><strong>Основные механики</strong><small>Что важно знать в начале</small></span><span class="summary-plus"></span></summary><div class="guide-content"><p>Опишите подтверждённые игровые системы, особенности мира и действия, которые должен знать новичок.</p><div class="rule-placeholder">[Добавьте описание механик проекта]</div></div></details> -->
+        <details class="guide-item"><summary><span class="guide-count">02</span><span><strong>Команды и полезные настройки</strong><small>Справочник команд</small></span><span class="summary-plus"></span></summary><div class="guide-content">
+          <p>Команды на сервере.</p>
+          <div class="rule-placeholder"><b>Глобальный чат</b><br><br><code>!<сообщение></code> отправить сообщение в глобальный чат</div>
+          <div class="rule-placeholder"><b>Личные сообщения</b><br><br><code>/w <игрок> <сообщение></code> - отправить личное сообщение игроку</div>
+          <div class="rule-placeholder"><b>Сесть</b><br><br>/sit - сесть на блок</div>
+          <div class="rule-placeholder"><b>Лечь</b><br><br>/lay - лечь на блоки</div>
+        </div></details>
+        <details class="guide-item"><summary><span class="guide-count">03</span><span><strong>Торговля и экономика</strong><small>Обмен и внутриигровые ценности</small></span><span class="summary-plus"></span></summary><div class="guide-content">
+          <p>Информация об игровой экономики сервера.</p>
+          <div class="rule-placeholder"><b>Какая валюта на Аманите?</b><br><br>Алмазы.</div>
+        </div></details>
+        <details class="guide-item"><summary><span class="guide-count">04</span><span><strong>Частые технические вопросы</strong><small>Решение технических проблем</small></span><span class="summary-plus"></span></summary><div class="guide-content">
+          <p>Для решения частых технических проблем обратитесь к администрации.</p>
+          <div class="rule-placeholder"><b>Как связаться с модерацией Аманиты?</b><br><br>В нашем Discord сервере в канале "поддержка", вам всего лишь нужна составить тикет и вам ответит модерация в течение 24 часов.</div>
+          <div class="rule-placeholder"><b>Термины, используемые на сервере</b><br><br>
+            <b>TPS (Ticks Per Second)</b> - количество игровых тактов сервера в секунду. Показывает, насколько стабильно работает сервер. Нормальное значение 20 TPS.
+            <br><b>PING</b> - время, за которое данные доходят от вашего устройства до сервера и обратно. Измеряется в миллисекундах (мс). Чем ниже значение, тем быстрее отклик.
+            <br><b>FPS (Frames Per Second)</b> - количество кадров, отображаемых игрой за секунду. Чем выше FPS, тем плавнее выглядит игровой процесс.
+            <br><b>SPT (Milliseconds Per Tick)</b> - время, за которое сервер обрабатывает один игровой такт. Чем меньше MSPT, тем лучше. Для стабильных 20 TPS обработка должна занимать не более 50 мс.
+            <br><b>Чанк (Chunk)</b> - часть игрового мира размером 16×16 блоков по горизонтали, которая загружается и обрабатывается игрой отдельно. Чанки помогают разделять и организовывать игровой мир. Чтобы увидеть чанки нажмите в игре F3 + G.
+            <br><b>АБ</b> - алмазные блоки
+            <br><b>Таб</b> - это экран, отображающийся при нажатии на кнопку Tab на клавиатуре. На этом экране отображается список игроков, а также базовая информация о сервере.
+            <br><b>ТЗ</b> - торговая зона
+            <br><b>Баджи</b> - это альтернативное название значков, от английского слова "badges", которое переводится как "значки"
+          </div>
+        </div></details>
       </div>
     </section>
 
@@ -171,7 +190,7 @@
     <div class="shell footer-main">
       <div class="footer-brand"><a class="brand" href="#home" data-nav="home"><img src="assets/logo.png" alt="" class="brand-logo"><span class="brand-copy"><strong>AMANITA<span class="brand-dot">.</span></strong><small>МИР ПОД КРОНАМИ</small></span></a><p>Независимый игровой проект и сообщество Minecraft. Информация на сайте дополняется командой проекта.</p></div>
       <div class="footer-col"><span class="meta-label">НАВИГАЦИЯ</span><button data-nav="about">О проекте</button><button data-nav="rules">Правила</button></div>
-      <div class="footer-col"><span class="meta-label">МАТЕРИАЛЫ</span><button data-nav="guides">Wiki / Гайды</button><button data-nav="faq">FAQ</button><button data-nav="community">Сообщество</button></div>
+      <div class="footer-col"><span class="meta-label">МАТЕРИАЛЫ</span><button data-nav="guides">Wiki</button><button data-nav="community">Сообщество</button></div>
       <div class="footer-col footer-contact"><span class="meta-label">НА СВЯЗИ</span><button data-nav="community">Все контакты ↗</button></div>
     </div>
     <div class="shell footer-bottom"><span>© <span id="current-year">2026</span> AMANITA</span></div>
