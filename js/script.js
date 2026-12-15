@@ -63,6 +63,34 @@ const SITE_CONFIG = {
 
   const navigate = (pageName) => activatePage(pageName);
 
+  const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Scrolls to an element inside the active page, accounting for a sticky/fixed header.
+  const scrollToElement = (element) => {
+    const header = document.querySelector('.site-header');
+    const headerPosition = header ? window.getComputedStyle(header).position : '';
+    const headerOffset = headerPosition === 'sticky' || headerPosition === 'fixed' ? header.offsetHeight : 0;
+    const top = element.getBoundingClientRect().top + window.scrollY - headerOffset - 16;
+    window.scrollTo({ top: Math.max(top, 0), behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
+  };
+
+  // Rules table of contents: scroll to the section but keep the URL hash as "#rules",
+  // otherwise the hash becomes "#rule-…", which isn't a page name.
+  document.addEventListener('click', (event) => {
+    const ruleLink = event.target.closest('.rules-index a[href^="#"]');
+    if (!ruleLink) return;
+    const target = document.getElementById(ruleLink.getAttribute('href').slice(1));
+    if (!target) return;
+    event.preventDefault();
+    scrollToElement(target);
+  });
+
+  // Maps a location hash to a page name; old links like "#rule-chat" open the rules page.
+  const resolveHash = (hash) => {
+    const name = hash.replace('#', '');
+    return name.startsWith('rule-') ? 'rules' : name || 'home';
+  };
+
   document.addEventListener('click', (event) => {
     const navTrigger = event.target.closest('[data-nav]');
     if (navTrigger) {
@@ -94,13 +122,16 @@ const SITE_CONFIG = {
   });
 
   window.addEventListener('popstate', () => {
-    const pageName = window.location.hash.replace('#', '') || 'home';
-    activatePage(pageName, { updateHash: false, scroll: false });
+    activatePage(resolveHash(window.location.hash), { updateHash: false, scroll: false });
   });
 
   // Open the correct tab when a user visits a direct URL such as /#rules.
-  const initialPage = window.location.hash.replace('#', '') || 'home';
-  activatePage(initialPage, { replace: true, scroll: false });
+  const initialHash = window.location.hash.replace('#', '');
+  activatePage(resolveHash(window.location.hash), { replace: true, scroll: false });
+  if (initialHash.startsWith('rule-')) {
+    const ruleTarget = document.getElementById(initialHash);
+    if (ruleTarget) scrollToElement(ruleTarget);
+  }
 
   // Server address and Discord invitation are deliberately empty until supplied by the owner.
   const serverAddress = SITE_CONFIG.serverAddress.trim();
